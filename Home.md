@@ -145,6 +145,9 @@ $ExportIntervalSeconds = 60   # 每 60 秒导出一次
      - “Entering loop: Export every 60 seconds…”
    就说明成功了。
 
+<img width="1707" height="862" alt="image" src="https://github.com/user-attachments/assets/ba323017-192b-402c-a7a7-64ff8bae2821" />
+
+
 4. **正常退出**
    - 要停止时，在黑色窗口按 `Ctrl + C`，然后按 `Y`/`回车` 确认。
    - 脚本会尝试把 CLIProxyAPI 一起关闭。
