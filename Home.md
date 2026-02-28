@@ -1,4 +1,4 @@
-# CLIProxyAPI 一键启动脚本使用说明（适合小白）
+# CLIProxyAPI 数据持久化与一键启动脚本使用说明（适合小白，ai撰写，适合部署在本地）
 
 ## 一、这个脚本是干什么的？
 
@@ -127,8 +127,8 @@ $ExportIntervalSeconds = 60   # 每 60 秒导出一次
    新建一个文件夹，比如 `D:\CLIProxyAPI`，把以下文件放进去：
    - `cli-proxy-api.exe`
    - `config.yaml`
-   - 把本文给出的 `start.ps1` 保存到这里
-   - 把 `start.bat` 也保存到这里
+   - 新建文件，把本文给出的 `start.ps1` 保存到这里
+   - 新建文件，把本文给出的 `start.bat` 也保存到这里
 
 2. **修改配置（只改 4 个地方）**
    用记事本或 VS Code 打开 `start.ps1`，根据上面【四】中的说明，检查/修改：
@@ -179,6 +179,9 @@ $ExportIntervalSeconds = 60   # 每 60 秒导出一次
 3. **导出/导入失败**
    - 大多是 `$ManagementKey` 或 `$ApiBaseUrl` 不正确；
    - 或 CLIProxyAPI 配置中未启用管理接口（`management.enable: true`）。
+
+4.语法报错（应该是这样定义）
+把代码放到krio、CC、codex等里面来进行编辑。我直接使用ai给出的代码会报错。
 
 ---
 
@@ -390,7 +393,7 @@ try {
 
 ---
 
-## 八、配套批处理（start.bat，方便双击）
+## 八、配套批处理（start.bat，方便双击，用于直接运行上述脚本）
 
 放在同一目录，用于双击启动上面的脚本：
 
@@ -406,4 +409,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0start.ps1"
 pause
 endlocal
 ```
+
+关于云端部署的数据持久化，我也发现一篇文章，仅供zeabur部署的小伙伴们参考。
+https://linux.do/t/topic/1375275
 
