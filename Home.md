@@ -210,7 +210,7 @@ $ExportIntervalSeconds = 60   # 每 60 秒导出一次
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-# ===== 1. 基本路径配置（一般不用改，只要文件都放在同一目录） =====
+# ===== 1. 基本路径配置（一般不用改，只要文件都放在同一目录，那么就会自动识别路径） =====
 $BaseDir    = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $ExePath    = Join-Path $BaseDir "cli-proxy-api.exe"   # 程序文件
 $ConfigPath = Join-Path $BaseDir "config.yaml"         # 配置文件
