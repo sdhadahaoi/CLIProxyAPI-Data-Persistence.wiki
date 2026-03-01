@@ -412,12 +412,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0start.ps1"
 pause
 endlocal
 ```
-
-#关于云端部署的数据持久化，我也发现一篇文章，仅供zeabur部署的小伙伴们参考。
+## 关于云端部署的数据持久化，我也发现一篇文章，仅供zeabur部署的小伙伴们参考。
 https://linux.do/t/topic/1375275
 
-
-#后续改进——将数据持久化与更新集中在一个界面内
+## 后续改进——将数据持久化与更新集中在一个界面内
 后续再次更新了一下，感觉脚本太多，于是决定集中在一个界面内
 
 
