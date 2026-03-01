@@ -413,6 +413,25 @@ pause
 endlocal
 ```
 
-关于云端部署的数据持久化，我也发现一篇文章，仅供zeabur部署的小伙伴们参考。
+#关于云端部署的数据持久化，我也发现一篇文章，仅供zeabur部署的小伙伴们参考。
 https://linux.do/t/topic/1375275
+
+
+#后续改进——将数据持久化与更新集中在一个界面内
+后续再次更新了一下，感觉脚本太多，于是决定集中在一个界面内
+
+
+<img width="1919" height="1022" alt="image" src="https://github.com/user-attachments/assets/561b6bb4-0398-41d8-99bd-ad4dfc40a7c2" />
+
+<img width="1915" height="1004" alt="image" src="https://github.com/user-attachments/assets/91063b97-f59d-4f9c-8597-17c8fba976de" />
+
+
+<img width="1918" height="992" alt="image" src="https://github.com/user-attachments/assets/b96d6fb7-67f1-4a56-8357-c9d44c0550bb" />
+
+<img width="1902" height="1008" alt="image" src="https://github.com/user-attachments/assets/cc72c054-c8f0-4970-b8b8-cc9cbcadf03c" />
+
+<img width="1919" height="952" alt="image" src="https://github.com/user-attachments/assets/3761e911-b778-4436-b25f-d1da15a18f7f" />
+
+
+
 
