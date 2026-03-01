@@ -428,6 +428,9 @@ https://linux.do/t/topic/1375275
 
 <img width="1902" height="1008" alt="image" src="https://github.com/user-attachments/assets/cc72c054-c8f0-4970-b8b8-cc9cbcadf03c" />
 
+<img width="1919" height="1001" alt="image" src="https://github.com/user-attachments/assets/2bd4c4e4-90f4-4194-af4a-d94bf5a87424" />
+
+
 <img width="1919" height="952" alt="image" src="https://github.com/user-attachments/assets/3761e911-b778-4436-b25f-d1da15a18f7f" />
 
 
